@@ -1,8 +1,0 @@
-# Python
-*.pyc
-__pycache__/
-venv/
-*.env
-
-# macOS
-.DS_Store
