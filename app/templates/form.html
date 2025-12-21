@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Page</title>
+</head>
+<body>
+    <h2>Submit Your Info</h2>
+    <form method="POST" action="/form">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+    <br>
+    <a href="/get-form-data">View Submitted Data (JSON)</a>
+</body>
+</html>
